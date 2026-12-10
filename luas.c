@@ -66,6 +66,8 @@ int main()
     default:
         printf("\nPilihan tidak tersedia!\n");
     }
-
+printf("\nTekan ENTER untuk keluar...");
+    getchar();
+    getchar();
     return 0;
 }
